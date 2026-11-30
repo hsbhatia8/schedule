@@ -976,7 +976,8 @@
         "2026-07-08",
         "2026-09-30",
         "2026-10-21",
-        "2026-11-11"
+        "2026-11-11",
+        "2026-12-02"
       ],
       "startMin": 30
     },
@@ -7611,6 +7612,17 @@
       "hour": 10,
       "startMin": 0,
       "duration": 0.5,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
+    },
+    {
+      "id": "3wdz1io0ma7mx3mpht2",
+      "title": "Prevention Group",
+      "date": "2026-12-02",
+      "duration": 1,
       "color": "red",
       "done": false,
       "recurring": false,
