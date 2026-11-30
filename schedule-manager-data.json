@@ -7658,6 +7658,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "mpfb0sav5mmx3mqz66",
+      "title": "Koren Podcast",
+      "date": "2026-12-03",
+      "hour": 8,
+      "startMin": 30,
+      "duration": 1,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
