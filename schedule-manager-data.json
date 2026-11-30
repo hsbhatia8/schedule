@@ -7749,6 +7749,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "yabcqggyl1gmx3mtjt7",
+      "title": "JACC advances review",
+      "date": "2026-12-01",
+      "hour": 14,
+      "startMin": 30,
+      "duration": 0.5,
+      "color": "gold",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
