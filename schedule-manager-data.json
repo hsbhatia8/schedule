@@ -7632,6 +7632,19 @@
       "recurDays": [],
       "recurExceptions": [],
       "taskId": "3oo8yw8ud1imrkw05zc"
+    },
+    {
+      "id": "wp8mcbebs6omx3mq14b",
+      "title": "Ix",
+      "date": "2026-12-02",
+      "hour": 14,
+      "startMin": 30,
+      "duration": 1,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
