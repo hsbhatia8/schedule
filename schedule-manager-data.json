@@ -7603,6 +7603,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "qiriimjbgvmx3mpdl6",
+      "title": "CAPR",
+      "date": "2026-12-02",
+      "hour": 10,
+      "startMin": 0,
+      "duration": 0.5,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
