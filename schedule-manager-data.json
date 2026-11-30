@@ -7577,6 +7577,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "7kommbybvfwmx3moy8q",
+      "title": "Slide review",
+      "date": "2026-12-01",
+      "hour": 13,
+      "startMin": 0,
+      "duration": 0.5,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
