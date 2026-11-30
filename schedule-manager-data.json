@@ -2,18 +2,6 @@
   "todos": {
     "active": [
       {
-        "id": "k2buddhcbjnmw9q22e1",
-        "text": "Internal R review",
-        "done": false,
-        "date": "",
-        "color": "orange",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 17,
-        "recurExceptions": [],
-        "nextRecur": null
-      },
-      {
         "id": "xzkrif7zkzfmpx9chcu",
         "text": "R01",
         "done": false,
