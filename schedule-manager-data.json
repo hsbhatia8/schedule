@@ -7564,6 +7564,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "7h7l9hy7t2lmx2tukcs",
+      "title": "Journals",
+      "date": "2026-11-30",
+      "hour": 17,
+      "startMin": 30,
+      "duration": 0.5,
+      "color": "orange",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
