@@ -7590,6 +7590,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "rtnnt3n8j7imx3mp873",
+      "title": "Fellow research",
+      "date": "2026-12-01",
+      "hour": 14,
+      "startMin": 0,
+      "duration": 2,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
