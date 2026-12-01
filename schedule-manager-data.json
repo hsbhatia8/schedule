@@ -7866,6 +7866,20 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "kysivsxo6simx58krr2",
+      "title": "MASLD tables",
+      "date": "2026-12-03",
+      "hour": 16,
+      "startMin": 30,
+      "duration": 0.5,
+      "color": "gold",
+      "taskId": "nc9ycegielmwpdaocp",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
