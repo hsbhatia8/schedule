@@ -7852,6 +7852,20 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "5lgwqc5ro8tmx58ko06",
+      "title": "Book chapter outline",
+      "date": "2026-12-04",
+      "hour": 11,
+      "startMin": 0,
+      "duration": 1,
+      "color": "gold",
+      "taskId": "mq3284ill7amwppb7xi",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
