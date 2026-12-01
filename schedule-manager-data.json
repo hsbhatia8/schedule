@@ -8885,7 +8885,7 @@
     {
       "id": "t2_1795204810810",
       "text": "Rx",
-      "done": false,
+      "done": true,
       "date": "2026-11-30",
       "recurring": "",
       "recurDays": []
