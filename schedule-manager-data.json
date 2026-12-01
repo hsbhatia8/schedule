@@ -7777,6 +7777,34 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "8on2zy4x3kxmx4wgx61",
+      "title": "Update CV",
+      "date": "2026-12-04",
+      "hour": 15,
+      "startMin": 0,
+      "duration": 0.5,
+      "color": "red",
+      "taskId": "aq1fy5q9r4cmpx9nvzd",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
+    },
+    {
+      "id": "piys4ebri4bmx4wh0k3",
+      "title": "JCL re review",
+      "date": "2026-12-04",
+      "hour": 15,
+      "startMin": 30,
+      "duration": 0.5,
+      "color": "red",
+      "taskId": "vbmgnvw7oflmwravy06",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
