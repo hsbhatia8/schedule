@@ -7838,6 +7838,20 @@
       "recurDays": [],
       "recurExceptions": [],
       "taskId": "xt8btmyqofcmpxatqs7"
+    },
+    {
+      "id": "kojx4s7nvebmx58k7lt",
+      "title": "Cumulative Lp(a)",
+      "date": "2026-12-02",
+      "hour": 15,
+      "startMin": 30,
+      "duration": 1,
+      "color": "gold",
+      "taskId": "9u4v3cc20q4mw2e67ee",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
