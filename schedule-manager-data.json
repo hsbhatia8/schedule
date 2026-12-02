@@ -8935,6 +8935,14 @@
       "date": "2026-11-30",
       "recurring": "",
       "recurDays": []
+    },
+    {
+      "id": "t2_1796253124136",
+      "text": "Medscape dates",
+      "done": false,
+      "date": "2026-12-02",
+      "recurring": "",
+      "recurDays": []
     }
   ]
 }
