@@ -46,6 +46,18 @@
         "recurHour": 9,
         "recurExceptions": [],
         "nextRecur": null
+      },
+      {
+        "id": "azvox3x8wh7mun3uj0u",
+        "text": "New CAC conversion / website",
+        "done": false,
+        "date": "",
+        "color": "orange",
+        "recurring": false,
+        "recurDays": [],
+        "recurHour": 9,
+        "recurExceptions": [],
+        "nextRecur": null
       }
     ],
     "later": [
@@ -135,18 +147,6 @@
         "done": false,
         "date": "",
         "color": "gold",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 9,
-        "recurExceptions": [],
-        "nextRecur": null
-      },
-      {
-        "id": "azvox3x8wh7mun3uj0u",
-        "text": "New CAC conversion / website",
-        "done": false,
-        "date": "",
-        "color": "orange",
         "recurring": false,
         "recurDays": [],
         "recurHour": 9,
