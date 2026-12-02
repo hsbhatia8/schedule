@@ -7989,12 +7989,6 @@
         "date": ""
       },
       {
-        "id": "2h3i064fcz5mpyaqgo1",
-        "name": "Insulin resistance HF",
-        "tag": "On Hold",
-        "date": ""
-      },
-      {
         "id": "ubiak09iv5mpyaqm0w",
         "name": "MASALA MESA PREVENT",
         "tag": "On Hold",
@@ -8079,6 +8073,12 @@
         "name": "LS7 Lp(a) AVC",
         "tag": "Submitted",
         "date": "Nov 23 EJPC"
+      },
+      {
+        "id": "2h3i064fcz5mpyaqgo1",
+        "name": "Insulin resistance HF",
+        "tag": "On Hold",
+        "date": ""
       },
       {
         "id": "8r21v7xmdmpmpyaiyhk",
