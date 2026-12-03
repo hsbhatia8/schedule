@@ -213,6 +213,18 @@
         "recurHour": 17,
         "recurExceptions": [],
         "nextRecur": null
+      },
+      {
+        "id": "alanfylzcs9mx6tflqa",
+        "text": "ACC flight",
+        "done": false,
+        "date": "",
+        "color": "gold",
+        "recurring": false,
+        "recurDays": [],
+        "recurHour": 9,
+        "recurExceptions": [],
+        "nextRecur": null
       }
     ],
     "deadlines": [
