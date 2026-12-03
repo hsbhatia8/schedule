@@ -203,18 +203,6 @@
         "nextRecur": null
       },
       {
-        "id": "57w583ez5h9muod7yz6",
-        "text": "ACC registration and hotel",
-        "done": false,
-        "date": "",
-        "color": "orange",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 17,
-        "recurExceptions": [],
-        "nextRecur": null
-      },
-      {
         "id": "alanfylzcs9mx6tflqa",
         "text": "ACC flight",
         "done": false,
@@ -7689,7 +7677,7 @@
       "startMin": 0,
       "duration": 1,
       "color": "red",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
@@ -7876,7 +7864,7 @@
       "duration": 1,
       "color": "gold",
       "taskId": "9u4v3cc20q4mw2e67ee",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
@@ -7946,7 +7934,7 @@
       "duration": 0.5,
       "color": "orange",
       "taskId": "57w583ez5h9muod7yz6",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
@@ -7973,6 +7961,20 @@
       "duration": 1,
       "color": "gold",
       "taskId": "9tc0fficeq9mx6su8yo",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
+    },
+    {
+      "id": "bhq77msav2mx6uw64m",
+      "title": "Cumulative Lp(a)",
+      "date": "2026-12-04",
+      "hour": 12,
+      "startMin": 0,
+      "duration": 1,
+      "color": "gold",
+      "taskId": "9u4v3cc20q4mw2e67ee",
       "done": false,
       "recurring": false,
       "recurDays": [],
