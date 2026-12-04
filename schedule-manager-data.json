@@ -8009,6 +8009,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "dfzk4e1ajd5mx9mmxuf",
+      "title": "E&I",
+      "date": "2026-12-08",
+      "hour": 14,
+      "startMin": 0,
+      "duration": 0.5,
+      "color": "orange",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
