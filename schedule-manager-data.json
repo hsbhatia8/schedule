@@ -70,6 +70,18 @@
         "recurHour": 9,
         "recurExceptions": [],
         "nextRecur": null
+      },
+      {
+        "id": "5rsso2ld9f8mwb7myvk",
+        "text": "AHA reimbursement",
+        "done": false,
+        "date": "",
+        "color": "orange",
+        "recurring": false,
+        "recurDays": [],
+        "recurHour": 17,
+        "recurExceptions": [],
+        "nextRecur": null
       }
     ],
     "later": [
@@ -187,18 +199,6 @@
         "recurring": false,
         "recurDays": [],
         "recurHour": 9,
-        "recurExceptions": [],
-        "nextRecur": null
-      },
-      {
-        "id": "5rsso2ld9f8mwb7myvk",
-        "text": "AHA reimbursement",
-        "done": false,
-        "date": "",
-        "color": "orange",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 17,
         "recurExceptions": [],
         "nextRecur": null
       },
