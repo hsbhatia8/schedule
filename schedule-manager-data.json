@@ -8003,7 +8003,7 @@
       "title": "Journals",
       "date": "2026-12-04",
       "hour": 16,
-      "startMin": 30,
+      "startMin": 0,
       "duration": 0.5,
       "color": "orange",
       "done": false,
