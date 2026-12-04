@@ -24,18 +24,6 @@
         "nextRecur": null
       },
       {
-        "id": "mq3284ill7amwppb7xi",
-        "text": "Book chapter outline",
-        "done": false,
-        "date": "",
-        "color": "gold",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 9,
-        "recurExceptions": [],
-        "nextRecur": null
-      },
-      {
         "id": "azvox3x8wh7mun3uj0u",
         "text": "New CAC conversion / website",
         "done": false,
@@ -7884,7 +7872,7 @@
       "duration": 1,
       "color": "gold",
       "taskId": "mq3284ill7amwppb7xi",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
