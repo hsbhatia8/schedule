@@ -7971,20 +7971,6 @@
       "recurExceptions": []
     },
     {
-      "id": "bufl91fichhmx6suaf1",
-      "title": "Ryan paper",
-      "date": "2026-12-04",
-      "hour": 18,
-      "startMin": 0,
-      "duration": 0.5,
-      "color": "gold",
-      "taskId": "9tc0fficeq9mx6su8yo",
-      "done": false,
-      "recurring": false,
-      "recurDays": [],
-      "recurExceptions": []
-    },
-    {
       "id": "bhq77msav2mx6uw64m",
       "title": "Cumulative Lp(a)",
       "date": "2026-12-04",
