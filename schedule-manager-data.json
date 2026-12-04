@@ -7886,7 +7886,7 @@
       "duration": 0.5,
       "color": "gold",
       "taskId": "nc9ycegielmwpdaocp",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
