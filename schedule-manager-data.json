@@ -7802,7 +7802,7 @@
       "duration": 0.5,
       "color": "red",
       "taskId": "vbmgnvw7oflmwravy06",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
@@ -7954,7 +7954,7 @@
       "startMin": 0,
       "duration": 0.5,
       "color": "orange",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
