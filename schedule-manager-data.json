@@ -8049,6 +8049,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "lm32qhx2n3hmx9p9fpa",
+      "title": "Website update",
+      "date": "2026-12-08",
+      "hour": 18,
+      "startMin": 30,
+      "duration": 0.5,
+      "color": "orange",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
