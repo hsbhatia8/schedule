@@ -9076,7 +9076,7 @@
     {
       "id": "t2_1796253124136",
       "text": "Medscape dates",
-      "done": false,
+      "done": true,
       "date": "2026-12-02",
       "recurring": "",
       "recurDays": []
@@ -9092,6 +9092,14 @@
     {
       "id": "t2_1796495524833",
       "text": "staff gifts",
+      "done": false,
+      "date": "2026-12-05",
+      "recurring": "",
+      "recurDays": []
+    },
+    {
+      "id": "t2_1796495533235",
+      "text": "medscape dates, hotel, flight",
       "done": false,
       "date": "2026-12-05",
       "recurring": "",
