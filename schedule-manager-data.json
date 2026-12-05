@@ -241,10 +241,10 @@
         "text": "Update CV",
         "done": false,
         "date": "2026-12-04",
-        "color": "orange",
+        "color": "red",
         "recurring": false,
         "recurDay": null,
-        "recurHour": 9,
+        "recurHour": 17,
         "recurDays": []
       },
       {
