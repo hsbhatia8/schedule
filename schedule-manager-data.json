@@ -8048,6 +8048,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "qpwipclaq3pmx9nwm4l",
+      "title": "NLA practical pearls",
+      "date": "2026-12-08",
+      "hour": 18,
+      "startMin": 0,
+      "duration": 0.5,
+      "color": "orange",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
