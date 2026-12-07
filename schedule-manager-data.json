@@ -8270,6 +8270,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "nwb4xe9dnpjmxcoga60",
+      "title": "Block",
+      "date": "2026-12-10",
+      "hour": 13,
+      "startMin": 0,
+      "duration": 0.5,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
