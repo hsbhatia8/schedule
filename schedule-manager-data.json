@@ -126,18 +126,6 @@
         "nextRecur": null
       },
       {
-        "id": "b5pmk4rb1cnmwfl2kfx",
-        "text": "Book chapter outline",
-        "done": false,
-        "date": "",
-        "color": "orange",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 9,
-        "recurExceptions": [],
-        "nextRecur": null
-      },
-      {
         "id": "driimdizsh8mwfbey4x",
         "text": "PCORI",
         "done": false,
