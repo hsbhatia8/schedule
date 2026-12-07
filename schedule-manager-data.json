@@ -8083,7 +8083,7 @@
       "date": "2026-12-08",
       "hour": 15,
       "startMin": 0,
-      "duration": 0.5,
+      "duration": 1,
       "color": "red",
       "done": false,
       "recurring": false,
