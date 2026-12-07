@@ -5285,30 +5285,6 @@
       "recurExceptions": []
     },
     {
-      "id": "5d2d3jppzklmumygz57",
-      "title": "SOMI 238",
-      "date": "2026-10-08",
-      "hour": 14,
-      "startMin": 0,
-      "duration": 2,
-      "color": "red",
-      "done": false,
-      "recurring": true,
-      "recurDays": [
-        3
-      ],
-      "recurExceptions": [
-        "2026-10-01"
-      ],
-      "doneExceptions": [
-        "2026-10-08",
-        "2026-10-15",
-        "2026-11-05",
-        "2026-11-12",
-        "2026-12-03"
-      ]
-    },
-    {
       "id": "2iwnpnvrpetmumzo1hm",
       "title": "AHA summary",
       "date": "2026-09-30",
