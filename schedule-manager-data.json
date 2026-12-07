@@ -8302,6 +8302,12 @@
   "projects": {
     "active": [
       {
+        "id": "kfzlxdloatcmpyai8od",
+        "name": "High HDL-C CAC",
+        "tag": "Submitted",
+        "date": "Nov 3 JAMA Open"
+      },
+      {
         "id": "ff3qjudt0qrmuyak2hq",
         "name": "MASLD CAC",
         "tag": "Active",
@@ -8430,12 +8436,6 @@
         "name": "PREVENT + Lpa",
         "tag": "Submitted",
         "date": "Oct 22 AJPC"
-      },
-      {
-        "id": "kfzlxdloatcmpyai8od",
-        "name": "High HDL-C CAC",
-        "tag": "Submitted",
-        "date": "Nov 3 JAMA Open"
       },
       {
         "id": "ja4a6wvl1omu3aco99",
