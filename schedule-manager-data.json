@@ -8134,6 +8134,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "ar7tg78w3o8mxcoceuu",
+      "title": "Family Heart",
+      "date": "2026-12-11",
+      "hour": 9,
+      "startMin": 0,
+      "duration": 1.5,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
