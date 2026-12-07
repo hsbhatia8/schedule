@@ -8227,6 +8227,20 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "b2bxaehfat5mxcoesfn",
+      "title": "AHA reimbursement",
+      "date": "2026-12-10",
+      "hour": 13,
+      "startMin": 0,
+      "duration": 0.5,
+      "color": "orange",
+      "taskId": "5rsso2ld9f8mwb7myvk",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
