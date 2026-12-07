@@ -8076,6 +8076,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "p82ml3lbbmemxco9pp6",
+      "title": "Fellow research",
+      "date": "2026-12-08",
+      "hour": 15,
+      "startMin": 0,
+      "duration": 0.5,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
