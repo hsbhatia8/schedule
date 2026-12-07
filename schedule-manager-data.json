@@ -7752,7 +7752,7 @@
       "title": "Grand rounds paperwork",
       "date": "2026-12-08",
       "hour": 14,
-      "startMin": 30,
+      "startMin": 0,
       "duration": 0.5,
       "color": "orange",
       "done": false,
