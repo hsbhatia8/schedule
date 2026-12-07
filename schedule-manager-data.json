@@ -9377,7 +9377,10 @@
       "done": false,
       "date": "2026-12-01",
       "recurring": "monthly",
-      "recurDays": []
+      "recurDays": [],
+      "doneDates": [
+        "2026-12-01"
+      ]
     },
     {
       "id": "t2_1795204810810",
