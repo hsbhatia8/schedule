@@ -102,33 +102,6 @@
         ]
       },
       {
-        "id": "3oo8yw8ud1imrkw05zc",
-        "text": "E&I",
-        "done": false,
-        "date": "",
-        "color": "orange",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": null,
-        "recurExceptions": [
-          "2026-11-04",
-          "2026-11-11",
-          "2026-11-18",
-          "2026-12-02"
-        ],
-        "nextRecur": null,
-        "calDoneExceptions": [
-          "2026-10-07",
-          "2026-10-14",
-          "2026-10-21",
-          "2026-10-28",
-          "2026-11-05",
-          "2026-11-13",
-          "2026-11-20",
-          "2026-12-02"
-        ]
-      },
-      {
         "id": "id3gku5r9fmvsazlgl",
         "text": "Lp(a) chapter, due Feb 1",
         "done": false,
