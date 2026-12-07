@@ -279,6 +279,18 @@
         "recurHour": 9,
         "recurExceptions": [],
         "nextRecur": null
+      },
+      {
+        "id": "ad7b6f530w6mxcqmonk",
+        "text": "HF slides",
+        "done": false,
+        "date": "2026-12-22",
+        "color": "red",
+        "recurring": false,
+        "recurDays": [],
+        "recurHour": 9,
+        "recurExceptions": [],
+        "nextRecur": null
       }
     ]
   },
@@ -8294,6 +8306,19 @@
       "startMin": 30,
       "duration": 0.5,
       "color": "orange",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
+    },
+    {
+      "id": "n022pdjamxmxcqmonk",
+      "title": "HF slides",
+      "date": "2026-12-22",
+      "hour": 17,
+      "startMin": 0,
+      "duration": 1,
+      "color": "red",
       "done": false,
       "recurring": false,
       "recurDays": [],
