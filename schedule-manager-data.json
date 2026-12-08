@@ -303,6 +303,18 @@
         "recurHour": 9,
         "recurExceptions": [],
         "nextRecur": null
+      },
+      {
+        "id": "3psph0k4lxhmxf6fmah",
+        "text": "JCL review",
+        "done": false,
+        "date": "2026-12-22",
+        "color": "red",
+        "recurring": false,
+        "recurDays": [],
+        "recurHour": 9,
+        "recurExceptions": [],
+        "nextRecur": null
       }
     ]
   },
@@ -8384,6 +8396,19 @@
       "startMin": 0,
       "duration": 0.5,
       "color": "gold",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
+    },
+    {
+      "id": "86jpeq20u9emxf6fmai",
+      "title": "JCL review",
+      "date": "2026-12-22",
+      "hour": 17,
+      "startMin": 0,
+      "duration": 1,
+      "color": "red",
       "done": false,
       "recurring": false,
       "recurDays": [],
