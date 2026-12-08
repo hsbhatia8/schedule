@@ -8414,6 +8414,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "m41f9973iecmxf9d9dk",
+      "title": "MASALA PREVENT paper",
+      "date": "2026-12-09",
+      "hour": 18,
+      "startMin": 0,
+      "duration": 0.5,
+      "color": "orange",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
