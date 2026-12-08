@@ -8380,11 +8380,11 @@
       "id": "j7ooe25nxgnmxcr31wb",
       "title": "Sign letter",
       "date": "2026-12-08",
-      "hour": 18,
+      "hour": 14,
       "startMin": 30,
       "duration": 0.5,
       "color": "orange",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
