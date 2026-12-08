@@ -647,7 +647,8 @@
         "2026-10-12",
         "2026-10-26",
         "2026-11-16",
-        "2026-11-23"
+        "2026-11-23",
+        "2026-12-07"
       ],
       "recurExceptions": [
         "2026-06-01",
@@ -8365,9 +8366,9 @@
     {
       "id": "j7ooe25nxgnmxcr31wb",
       "title": "Sign letter",
-      "date": "2026-12-07",
-      "hour": 17,
-      "startMin": 0,
+      "date": "2026-12-08",
+      "hour": 18,
+      "startMin": 30,
       "duration": 0.5,
       "color": "orange",
       "done": false,
