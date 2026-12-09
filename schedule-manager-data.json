@@ -12,18 +12,6 @@
         "recurHour": null
       },
       {
-        "id": "nc9ycegielmwpdaocp",
-        "text": "MASLD tables",
-        "done": false,
-        "date": "",
-        "color": "gold",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 9,
-        "recurExceptions": [],
-        "nextRecur": null
-      },
-      {
         "id": "azvox3x8wh7mun3uj0u",
         "text": "New CAC conversion / website",
         "done": false,
@@ -8237,7 +8225,7 @@
       "duration": 1,
       "color": "gold",
       "taskId": "nc9ycegielmwpdaocp",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
