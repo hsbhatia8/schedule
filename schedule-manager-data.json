@@ -8433,12 +8433,6 @@
   "projects": {
     "active": [
       {
-        "id": "kfzlxdloatcmpyai8od",
-        "name": "High HDL-C CAC",
-        "tag": "Submitted",
-        "date": "Nov 3 JAMA Open"
-      },
-      {
         "id": "ff3qjudt0qrmuyak2hq",
         "name": "MASLD CAC",
         "tag": "Active",
@@ -8585,6 +8579,12 @@
         "name": "Insulin resistance HF",
         "tag": "Submitted",
         "date": "Dec 4 EJPC"
+      },
+      {
+        "id": "kfzlxdloatcmpyai8od",
+        "name": "High HDL-C CAC",
+        "tag": "Submitted",
+        "date": "Nov 3 JAMA Open"
       },
       {
         "id": "8r21v7xmdmpmpyaiyhk",
