@@ -8472,6 +8472,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "z5yo4hh26ymxhszfhh",
+      "title": "Medscape",
+      "date": "2026-12-10",
+      "hour": 14,
+      "startMin": 30,
+      "duration": 0.5,
+      "color": "orange",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
