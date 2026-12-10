@@ -8235,9 +8235,9 @@
     {
       "id": "b2bxaehfat5mxcoesfn",
       "title": "AHA reimbursement",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "hour": 18,
-      "startMin": 30,
+      "startMin": 0,
       "duration": 0.5,
       "color": "orange",
       "taskId": "5rsso2ld9f8mwb7myvk",
