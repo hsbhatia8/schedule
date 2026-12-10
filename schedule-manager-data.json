@@ -8465,7 +8465,7 @@
       "title": "Medscape",
       "date": "2026-12-10",
       "hour": 18,
-      "startMin": 30,
+      "startMin": 0,
       "duration": 0.5,
       "color": "orange",
       "done": false,
