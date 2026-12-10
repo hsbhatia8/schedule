@@ -8490,16 +8490,16 @@
   "projects": {
     "active": [
       {
-        "id": "ff3qjudt0qrmuyak2hq",
-        "name": "MASLD CAC",
-        "tag": "Active",
-        "date": ""
-      },
-      {
         "id": "cdp74bxypuwmq64i1vt",
         "name": "BEACON score",
         "tag": "On Hold",
         "date": "Oct 22 EHJ"
+      },
+      {
+        "id": "ff3qjudt0qrmuyak2hq",
+        "name": "MASLD CAC",
+        "tag": "On Hold",
+        "date": ""
       },
       {
         "id": "5sb6blhqdq8mvra0vm3",
