@@ -8576,6 +8576,18 @@
         "date": ""
       },
       {
+        "id": "acsmg4p1ybsmxi6e3yh",
+        "name": "CAC athletes",
+        "tag": "On Hold",
+        "date": ""
+      },
+      {
+        "id": "qi42dfyfejkmvr9y63a",
+        "name": "LDL-C cumulative exposure CAC 0",
+        "tag": "On Hold",
+        "date": ""
+      },
+      {
         "id": "lwplr4p8f3cmpyaqqag",
         "name": "South Asian registry",
         "tag": "On Hold",
@@ -8591,18 +8603,6 @@
         "id": "bts68rgbbnwmw2fupx1",
         "name": "Lp(a) Management Review",
         "tag": "Active",
-        "date": ""
-      },
-      {
-        "id": "qi42dfyfejkmvr9y63a",
-        "name": "LDL-C cumulative exposure CAC 0",
-        "tag": "On Hold",
-        "date": ""
-      },
-      {
-        "id": "acsmg4p1ybsmxi6e3yh",
-        "name": "CAC athletes",
-        "tag": "On Hold",
         "date": ""
       }
     ],
