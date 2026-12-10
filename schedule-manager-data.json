@@ -8598,6 +8598,12 @@
         "name": "LDL-C cumulative exposure CAC 0",
         "tag": "On Hold",
         "date": ""
+      },
+      {
+        "id": "acsmg4p1ybsmxi6e3yh",
+        "name": "CAC athletes",
+        "tag": "On Hold",
+        "date": ""
       }
     ],
     "onhold": [
