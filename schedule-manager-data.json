@@ -8595,6 +8595,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "bs86g2iux99mxjlyub7",
+      "title": "R01",
+      "date": "2026-12-16",
+      "hour": 10,
+      "startMin": 0,
+      "duration": 1,
+      "color": "orange",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
