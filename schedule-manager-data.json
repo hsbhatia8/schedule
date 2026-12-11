@@ -7974,10 +7974,10 @@
     {
       "id": "fsi60j85p3qmx9663ug",
       "title": "AJPC review",
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "hour": 17,
       "startMin": 0,
-      "duration": 1,
+      "duration": 0.5,
       "color": "red",
       "done": false,
       "recurring": false,
