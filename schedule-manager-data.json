@@ -8634,6 +8634,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "29avvl5tshumxjm96x1",
+      "title": "Review proposals",
+      "date": "2026-12-15",
+      "hour": 13,
+      "startMin": 30,
+      "duration": 0.5,
+      "color": "gold",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
