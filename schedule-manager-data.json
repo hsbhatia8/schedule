@@ -976,7 +976,8 @@
         "2026-10-21",
         "2026-11-11",
         "2026-12-02",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-16"
       ],
       "startMin": 30
     },
@@ -8469,6 +8470,32 @@
       "hour": 14,
       "startMin": 0,
       "duration": 2,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
+    },
+    {
+      "id": "qa2n3yp96omxjlp96c",
+      "title": "Meeting",
+      "date": "2026-12-16",
+      "hour": 13,
+      "startMin": 30,
+      "duration": 0.5,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
+    },
+    {
+      "id": "jdz0u63tc5mxjlpa37",
+      "title": "Prevention Group",
+      "date": "2026-12-16",
+      "hour": 14,
+      "startMin": 0,
+      "duration": 1,
       "color": "red",
       "done": false,
       "recurring": false,
