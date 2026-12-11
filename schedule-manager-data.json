@@ -750,8 +750,7 @@
         "2026-09-29",
         "2026-11-10",
         "2026-12-01",
-        "2026-12-08",
-        "2026-12-15"
+        "2026-12-08"
       ]
     },
     {
@@ -8459,17 +8458,6 @@
       "duration": 0.5,
       "color": "red",
       "done": true,
-      "recurring": false,
-      "recurDays": [],
-      "recurExceptions": []
-    },
-    {
-      "id": "ibubvn5p7tpmxjlofpt",
-      "title": "Block",
-      "date": "2026-12-15",
-      "duration": 2.5,
-      "color": "red",
-      "done": false,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
