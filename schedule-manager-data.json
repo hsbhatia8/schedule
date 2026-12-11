@@ -8644,12 +8644,6 @@
         "date": "Nov 23 EJPC"
       },
       {
-        "id": "2h3i064fcz5mpyaqgo1",
-        "name": "Insulin resistance HF",
-        "tag": "Submitted",
-        "date": "Dec 4 EJPC"
-      },
-      {
         "id": "kfzlxdloatcmpyai8od",
         "name": "High HDL-C CAC",
         "tag": "Submitted",
@@ -8666,6 +8660,12 @@
         "name": "OxPL IL6",
         "tag": "On Hold",
         "date": ""
+      },
+      {
+        "id": "2h3i064fcz5mpyaqgo1",
+        "name": "Insulin resistance HF",
+        "tag": "None",
+        "date": "Dec 4 EJPC"
       }
     ],
     "completed": [
