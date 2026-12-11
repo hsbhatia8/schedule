@@ -8461,6 +8461,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "neekgmgsrwmxjloxot",
+      "title": "Research meetings",
+      "date": "2026-12-15",
+      "hour": 14,
+      "startMin": 0,
+      "duration": 2,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
