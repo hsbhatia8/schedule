@@ -8287,7 +8287,7 @@
       "duration": 0.5,
       "color": "orange",
       "taskId": "azvox3x8wh7mun3uj0u",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
