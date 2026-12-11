@@ -8220,7 +8220,7 @@
       "duration": 0.5,
       "color": "orange",
       "taskId": "5rsso2ld9f8mwb7myvk",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
