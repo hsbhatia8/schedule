@@ -222,18 +222,6 @@
         "nextRecur": null
       },
       {
-        "id": "4zq697oijo9mwb7s77a",
-        "text": "Medscape slides 2",
-        "done": false,
-        "date": "2026-12-18",
-        "color": "red",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 9,
-        "recurExceptions": [],
-        "nextRecur": null
-      },
-      {
         "id": "rr0b44wycf9mwp9btn2",
         "text": "Journal club",
         "done": false,
@@ -8456,7 +8444,7 @@
       "startMin": 30,
       "duration": 0.5,
       "color": "orange",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
