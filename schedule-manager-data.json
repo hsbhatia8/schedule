@@ -8775,6 +8775,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "lqlf33lkz39mxnqfquk",
+      "title": "Stats zoom",
+      "date": "2026-12-16",
+      "hour": 10,
+      "startMin": 0,
+      "duration": 1,
+      "color": "red",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
