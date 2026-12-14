@@ -8731,6 +8731,20 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "ggu91z4emirmxnk3x60",
+      "title": "JCL review",
+      "date": "2026-12-18",
+      "hour": 15,
+      "startMin": 30,
+      "duration": 1,
+      "color": "red",
+      "taskId": "3psph0k4lxhmxf6fmah",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
