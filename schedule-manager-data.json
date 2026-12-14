@@ -8675,6 +8675,20 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "vac9cllbzoomxnk2x6o",
+      "title": "New CAC conversion / website",
+      "date": "2026-12-18",
+      "hour": 12,
+      "startMin": 0,
+      "duration": 1,
+      "color": "orange",
+      "taskId": "azvox3x8wh7mun3uj0u",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
