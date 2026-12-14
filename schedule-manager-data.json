@@ -8703,6 +8703,20 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "yjmo7zqqsymxnk3jnx",
+      "title": "PCVD review",
+      "date": "2026-12-18",
+      "hour": 14,
+      "startMin": 30,
+      "duration": 1,
+      "color": "red",
+      "taskId": "1r7e6odp1e3mxcr1m4d",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
