@@ -8773,6 +8773,20 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "7edn93jqiqamxnk4ind",
+      "title": "Journal club",
+      "date": "2026-12-18",
+      "hour": 18,
+      "startMin": 0,
+      "duration": 1,
+      "color": "red",
+      "taskId": "rr0b44wycf9mwp9btn2",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
