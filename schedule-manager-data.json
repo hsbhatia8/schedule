@@ -9720,7 +9720,7 @@
     {
       "id": "t2_1796495521482",
       "text": "xmas gifts",
-      "done": false,
+      "done": true,
       "date": "2026-12-05",
       "recurring": "",
       "recurDays": []
