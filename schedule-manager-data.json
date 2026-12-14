@@ -8661,6 +8661,20 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "lzy46cfbsemxnk2rrj",
+      "title": "Ryan paper",
+      "date": "2026-12-18",
+      "hour": 11,
+      "startMin": 0,
+      "duration": 1,
+      "color": "gold",
+      "taskId": "9tc0fficeq9mx6su8yo",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
