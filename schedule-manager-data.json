@@ -8864,12 +8864,6 @@
     ],
     "mentored": [
       {
-        "id": "mect6lvlc0pmpyajrjd",
-        "name": "Lp(a) carotid",
-        "tag": "On Hold",
-        "date": ""
-      },
-      {
         "id": "ubiak09iv5mpyaqm0w",
         "name": "MASALA MESA PREVENT",
         "tag": "On Hold",
@@ -8978,6 +8972,12 @@
         "name": "High HDL-C CAC",
         "tag": "Submitted",
         "date": "Dec 11 JACC advances"
+      },
+      {
+        "id": "mect6lvlc0pmpyajrjd",
+        "name": "Lp(a) carotid",
+        "tag": "On Hold",
+        "date": ""
       },
       {
         "id": "2h3i064fcz5mpyaqgo1",
