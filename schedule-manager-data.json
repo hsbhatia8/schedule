@@ -695,7 +695,8 @@
         "2026-11-03",
         "2026-11-17",
         "2026-12-01",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-15"
       ],
       "recurExceptions": [
         "2026-06-02",
@@ -8474,7 +8475,7 @@
       "startMin": 0,
       "duration": 2,
       "color": "red",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
