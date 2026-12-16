@@ -9741,7 +9741,7 @@
     {
       "id": "t2_1792601620115",
       "text": "Vacations",
-      "done": false,
+      "done": true,
       "date": "2026-12-14",
       "recurring": "",
       "recurDays": []
@@ -9910,7 +9910,7 @@
     {
       "id": "t2_1796495533235",
       "text": "medscape dates, hotel, flight",
-      "done": false,
+      "done": true,
       "date": "2026-12-05",
       "recurring": "",
       "recurDays": []
