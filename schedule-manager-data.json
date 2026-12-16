@@ -9810,7 +9810,21 @@
       "id": "gxlhgdn4tamxpfkuzf",
       "name": "Komal Hombal",
       "stage": "Resident",
-      "projects": []
+      "projects": [
+        {
+          "id": "iyadkpt1jqmxqfjlc3",
+          "name": "apoB LDL-C MASALA?",
+          "status": "Active",
+          "abstract": {
+            "text": "",
+            "tag": ""
+          },
+          "manuscript": {
+            "text": "",
+            "tag": ""
+          }
+        }
+      ]
     }
   ],
   "theme": {
