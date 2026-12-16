@@ -8785,7 +8785,7 @@
       "duration": 1,
       "color": "red",
       "taskId": "8w1cv92038lmpzoj7gf",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
@@ -8878,6 +8878,19 @@
       "duration": 0.5,
       "color": "red",
       "taskId": "9vhslaubvsmxqc4gf9",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
+    },
+    {
+      "id": "z967fbosmcdmxqsb138",
+      "title": "Medicine GR",
+      "date": "2026-12-18",
+      "hour": 10,
+      "startMin": 30,
+      "duration": 0.5,
+      "color": "orange",
       "done": false,
       "recurring": false,
       "recurDays": [],
