@@ -9750,7 +9750,21 @@
       "id": "2bag5ice0hxmxfd1veh",
       "name": "Sharon Binoy",
       "stage": "Resident",
-      "projects": []
+      "projects": [
+        {
+          "id": "4ngt5wmxs5ymxqfj74h",
+          "name": "Residual Risk",
+          "status": "Active",
+          "abstract": {
+            "text": "",
+            "tag": ""
+          },
+          "manuscript": {
+            "text": "",
+            "tag": ""
+          }
+        }
+      ]
     },
     {
       "id": "8z45e3eo81mmxfd28w9",
