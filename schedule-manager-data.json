@@ -9770,7 +9770,21 @@
       "id": "8z45e3eo81mmxfd28w9",
       "name": "Angela Acosta",
       "stage": "Resident",
-      "projects": []
+      "projects": [
+        {
+          "id": "i146zyht54cmxqfjegz",
+          "name": "Cumulative LDL-C CAC 0",
+          "status": "Active",
+          "abstract": {
+            "text": "",
+            "tag": ""
+          },
+          "manuscript": {
+            "text": "",
+            "tag": ""
+          }
+        }
+      ]
     },
     {
       "id": "5wve3l2bis5mxfd2gui",
