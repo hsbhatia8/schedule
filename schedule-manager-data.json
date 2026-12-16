@@ -8815,6 +8815,19 @@
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
+    },
+    {
+      "id": "0np8t8dgamrmxpd70rl",
+      "title": "UCSD training",
+      "date": "2026-12-16",
+      "hour": 17,
+      "startMin": 0,
+      "duration": 0.5,
+      "color": "gold",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
     }
   ],
   "projects": {
