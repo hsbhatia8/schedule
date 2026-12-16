@@ -9749,7 +9749,21 @@
       "id": "5wve3l2bis5mxfd2gui",
       "name": "Jamie Marsal",
       "stage": "Medical Student",
-      "projects": []
+      "projects": [
+        {
+          "id": "742hwrgjkpemxqficr7",
+          "name": "Lp(a) VTE",
+          "status": "Active",
+          "abstract": {
+            "text": "",
+            "tag": ""
+          },
+          "manuscript": {
+            "text": "",
+            "tag": ""
+          }
+        }
+      ]
     },
     {
       "id": "gxlhgdn4tamxpfkuzf",
