@@ -9922,6 +9922,14 @@
       "date": "2026-12-05",
       "recurring": "",
       "recurDays": []
+    },
+    {
+      "id": "t2_1797389674841",
+      "text": "Rental car",
+      "done": false,
+      "date": "2026-12-15",
+      "recurring": "",
+      "recurDays": []
     }
   ]
 }
