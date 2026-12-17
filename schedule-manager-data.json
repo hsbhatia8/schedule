@@ -261,7 +261,7 @@
       {
         "id": "5wablx6r92smx9663ug",
         "text": "AJPC review",
-        "done": false,
+        "done": true,
         "date": "2026-12-09",
         "color": "red",
         "recurring": false,
