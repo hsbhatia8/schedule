@@ -8772,7 +8772,7 @@
       "duration": 1,
       "color": "red",
       "taskId": "7rbi99scc1mxgbv1vr",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
