@@ -259,18 +259,6 @@
         "nextRecur": null
       },
       {
-        "id": "5wablx6r92smx9663ug",
-        "text": "AJPC review",
-        "done": true,
-        "date": "2026-12-09",
-        "color": "red",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 9,
-        "recurExceptions": [],
-        "nextRecur": null
-      },
-      {
         "id": "ad7b6f530w6mxcqmonk",
         "text": "HF slides",
         "done": false,
