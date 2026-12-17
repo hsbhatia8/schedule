@@ -8700,7 +8700,7 @@
       "title": "AHA reimbursement",
       "date": "2026-12-18",
       "hour": 13,
-      "startMin": 30,
+      "startMin": 0,
       "duration": 0.5,
       "color": "orange",
       "taskId": "5rsso2ld9f8mwb7myvk",
