@@ -248,18 +248,6 @@
         "nextRecur": null
       },
       {
-        "id": "1r7e6odp1e3mxcr1m4d",
-        "text": "PCVD review",
-        "done": false,
-        "date": "2026-12-20",
-        "color": "red",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 9,
-        "recurExceptions": [],
-        "nextRecur": null
-      },
-      {
         "id": "3psph0k4lxhmxf6fmah",
         "text": "JCL review",
         "done": false,
@@ -8710,7 +8698,7 @@
       "duration": 0.5,
       "color": "red",
       "taskId": "1r7e6odp1e3mxcr1m4d",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
