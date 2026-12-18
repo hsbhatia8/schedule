@@ -899,7 +899,8 @@
         "2026-10-01",
         "2026-10-15",
         "2026-11-12",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-17"
       ]
     },
     {
@@ -5407,7 +5408,8 @@
         "2026-10-15",
         "2026-11-12",
         "2026-12-03",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-17"
       ]
     },
     {
@@ -8543,7 +8545,7 @@
       "startMin": 30,
       "duration": 0.5,
       "color": "red",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
@@ -8556,7 +8558,7 @@
       "startMin": 0,
       "duration": 1,
       "color": "red",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
@@ -8569,7 +8571,7 @@
       "startMin": 30,
       "duration": 0.5,
       "color": "red",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
