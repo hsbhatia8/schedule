@@ -317,6 +317,18 @@
         "recurHour": 9,
         "recurExceptions": [],
         "nextRecur": null
+      },
+      {
+        "id": "zkgiarzwitamxt58qrs",
+        "text": "JAMA IM review",
+        "done": false,
+        "date": "2027-01-01",
+        "color": "red",
+        "recurring": false,
+        "recurDays": [],
+        "recurHour": 9,
+        "recurExceptions": [],
+        "nextRecur": null
       }
     ]
   },
@@ -8908,6 +8920,19 @@
       "startMin": 0,
       "duration": 0.5,
       "color": "orange",
+      "done": false,
+      "recurring": false,
+      "recurDays": [],
+      "recurExceptions": []
+    },
+    {
+      "id": "fjr4miy3unhmxt58qrs",
+      "title": "JAMA IM review",
+      "date": "2027-01-01",
+      "hour": 17,
+      "startMin": 0,
+      "duration": 1,
+      "color": "red",
       "done": false,
       "recurring": false,
       "recurDays": [],
