@@ -248,18 +248,6 @@
         "nextRecur": null
       },
       {
-        "id": "3psph0k4lxhmxf6fmah",
-        "text": "JCL review",
-        "done": false,
-        "date": "2026-12-22",
-        "color": "red",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 9,
-        "recurExceptions": [],
-        "nextRecur": null
-      },
-      {
         "id": "7rbi99scc1mxgbv1vr",
         "text": "NLA practical pearls",
         "done": false,
@@ -8726,7 +8714,7 @@
       "duration": 0.5,
       "color": "red",
       "taskId": "3psph0k4lxhmxf6fmah",
-      "done": false,
+      "done": true,
       "recurring": false,
       "recurDays": [],
       "recurExceptions": []
