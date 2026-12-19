@@ -22,6 +22,18 @@
         "recurHour": 9,
         "recurExceptions": [],
         "nextRecur": null
+      },
+      {
+        "id": "id3gku5r9fmvsazlgl",
+        "text": "Lp(a) chapter, due Feb 1",
+        "done": false,
+        "date": "",
+        "color": "gold",
+        "recurring": false,
+        "recurDays": [],
+        "recurHour": 9,
+        "recurExceptions": [],
+        "nextRecur": null
       }
     ],
     "later": [
@@ -67,18 +79,6 @@
           "2026-12-11",
           "2026-12-18"
         ]
-      },
-      {
-        "id": "id3gku5r9fmvsazlgl",
-        "text": "Lp(a) chapter, due Feb 1",
-        "done": false,
-        "date": "",
-        "color": "gold",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 9,
-        "recurExceptions": [],
-        "nextRecur": null
       },
       {
         "id": "7yk5he74qwxmvvmtx85",
