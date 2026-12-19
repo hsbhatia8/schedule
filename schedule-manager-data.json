@@ -248,18 +248,6 @@
         "nextRecur": null
       },
       {
-        "id": "9vhslaubvsmxqc4gf9",
-        "text": "JACC img review",
-        "done": false,
-        "date": "2026-12-30",
-        "color": "red",
-        "recurring": false,
-        "recurDays": [],
-        "recurHour": 9,
-        "recurExceptions": [],
-        "nextRecur": null
-      },
-      {
         "id": "zkgiarzwitamxt58qrs",
         "text": "JAMA IM review",
         "done": false,
