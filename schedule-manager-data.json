@@ -9002,12 +9002,6 @@
         "date": "JCL Oct 13"
       },
       {
-        "id": "5kpvq9ttvdimwf91kr6",
-        "name": "PREVENT + Lpa",
-        "tag": "None",
-        "date": "Oct 22 AJPC"
-      },
-      {
         "id": "ja4a6wvl1omu3aco99",
         "name": "Lp(a) HDP CAC",
         "tag": "Submitted",
@@ -9036,6 +9030,12 @@
         "name": "Insulin resistance HF",
         "tag": "Submitted",
         "date": "Dec 16 JAHA"
+      },
+      {
+        "id": "5kpvq9ttvdimwf91kr6",
+        "name": "PREVENT + Lpa",
+        "tag": "None",
+        "date": "Oct 22 AJPC"
       },
       {
         "id": "8r21v7xmdmpmpyaiyhk",
