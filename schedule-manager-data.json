@@ -9014,12 +9014,6 @@
         "date": "Dec 11 JACC advances"
       },
       {
-        "id": "2h3i064fcz5mpyaqgo1",
-        "name": "Insulin resistance HF",
-        "tag": "Submitted",
-        "date": "Dec 16 JAHA"
-      },
-      {
         "id": "mect6lvlc0pmpyajrjd",
         "name": "Lp(a) carotid",
         "tag": "Submitted",
@@ -9030,6 +9024,12 @@
         "name": "LS7 Lp(a) AVC",
         "tag": "Submitted",
         "date": "Dec 30 EHJ Open"
+      },
+      {
+        "id": "2h3i064fcz5mpyaqgo1",
+        "name": "Insulin resistance HF",
+        "tag": "None",
+        "date": "Dec 16 JAHA"
       },
       {
         "id": "5kpvq9ttvdimwf91kr6",
