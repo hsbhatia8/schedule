@@ -9020,16 +9020,16 @@
         "date": "Dec 11 JACC advances"
       },
       {
-        "id": "mect6lvlc0pmpyajrjd",
-        "name": "Lp(a) carotid",
-        "tag": "Submitted",
-        "date": "Dec 15 JACC"
-      },
-      {
         "id": "2h3i064fcz5mpyaqgo1",
         "name": "Insulin resistance HF",
         "tag": "Submitted",
         "date": "Dec 16 JAHA"
+      },
+      {
+        "id": "mect6lvlc0pmpyajrjd",
+        "name": "Lp(a) carotid",
+        "tag": "Submitted",
+        "date": "Dec 28 JACC Imaging"
       },
       {
         "id": "5kpvq9ttvdimwf91kr6",
