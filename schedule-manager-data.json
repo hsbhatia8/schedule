@@ -9877,7 +9877,7 @@
     {
       "id": "t2_1792601622385",
       "text": "Water heater",
-      "done": false,
+      "done": true,
       "date": "2026-12-18",
       "recurring": "",
       "recurDays": []
