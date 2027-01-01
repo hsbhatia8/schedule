@@ -10070,6 +10070,14 @@
       "date": "2026-12-17",
       "recurring": "",
       "recurDays": []
+    },
+    {
+      "id": "t2_1798771604370",
+      "text": "Lights",
+      "done": false,
+      "date": "2026-12-31",
+      "recurring": "",
+      "recurDays": []
     }
   ]
 }
